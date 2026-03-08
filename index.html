@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ica Beauty Salon</title>
+
+<style>
+body{
+font-family: Arial;
+margin:0;
+background:#fafafa;
+color:#333;
+}
+
+header{
+background:#ff7aa2;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 10px;
+font-weight:bold;
+}
+
+.hero{
+background:url('https://source.unsplash.com/1600x900/?beauty,salon') center/cover;
+height:420px;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero div{
+background:rgba(0,0,0,0.5);
+padding:20px;
+border-radius:10px;
+}
+
+.btn{
+background:#ff4d6d;
+padding:12px 25px;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+display:inline-block;
+margin-top:10px;
+}
+
+.services{
+padding:40px 20px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:12px;
+width:260px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.price{
+color:#ff4d6d;
+font-weight:bold;
+margin-top:10px;
+}
+
+.products{
+padding:40px;
+background:#f3f3f3;
+text-align:center;
+}
+
+.product-grid{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.product{
+background:white;
+padding:10px;
+border-radius:10px;
+width:200px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.product img{
+width:100%;
+border-radius:10px;
+}
+
+.map{
+padding:40px;
+text-align:center;
+}
+
+footer{
+background:#333;
+color:pink;
+padding:20px;
+text-align:center;
+}
+
+/* tombol whatsapp melayang */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Ica Beauty Salon</div>
+<nav>
+<a href="#layanan">Layanan</a>
+<a href="#produk">Produk</a>
+<a href="#lokasi">Lokasi</a>
+</nav>
+</header>
+
+<div class="hero">
+<div>
+<h1>Rambut Cantik Dimulai Dari Perawatan Terbaik</h1>
+<p>Booking sekarang juga</p>
+<a href="https://wa.me/6285697139909" class="btn">Booking WhatsApp</a>
+</div>
+</div>
+
+<section class="services" id="layanan">
+<h2>Layanan Unggulan</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Haircut & Styling</h3>
+<p>Potong rambut sesuai bentuk wajah</p>
+<div class="price">Rp75.000</div>
+</div>
+
+<div class="card">
+<h3>Hair Treatment</h3>
+<p>Perawatan rambut rusak & kering</p>
+<div class="price">Rp150.000</div>
+</div>
+
+<div class="card">
+<h3>Hair Coloring</h3>
+<p>Full color, highlight, ombre</p>
+<div class="price">Rp300.000</div>
+</div>
+
+</div>
+</section>
+
+<section class="products" id="produk">
+<h2>Produk Perawatan</h2>
+
+<div class="product-grid">
+
+<div class="product">
+<img src="https://source.unsplash.com/300x300/?shampoo">
+<p>Shampoo Premium</p>
+</div>
+
+<div class="product">
+<img src="https://source.unsplash.com/300x300/?haircare">
+<p>Hair Vitamin</p>
+</div>
+
+<div class="product">
+<img src="https://source.unsplash.com/300x300/?hairmask">
+<p>Hair Mask</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="map" id="lokasi">
+<h2>Lokasi Salon</h2>
+
+<iframe 
+src="https://maps.google.com/maps?q=kab.tangerang banten kec.jayanti desa pangkat jln seradan hilir&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="90%" 
+height="300"
+style="border:0;">
+</iframe>
+
+</section>
+
+<footer>
+<p>Lokasi: Jl Desa Pangkat Kp Pabuaran</p>
+<p>Buka: 09:00 - 21:00</p>
+<p>WhatsApp: 0856-9713-9909</p>
+</footer>
+
+<a href="https://wa.me/6285697139909" class="whatsapp">WA</a>
+
+</body>
+</html>
